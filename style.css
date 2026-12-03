@@ -1,0 +1,50 @@
+.s1{
+    color: #FFFFFFA6;
+    padding: 10px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #9DC82C;
+}
+.ar1 img{
+   padding-left: 40px;    
+}
+.ar2{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.ar3{
+    display: flex;
+    gap: 20px;
+    padding-right: 40px;
+
+}
+.im3{
+    display: none;
+}
+
+@media (max-width: 510px){
+    .ar2{
+        display: none;
+    }
+    .im1{
+        display: none;
+    }
+    .im3{
+        display: inline;
+    }
+    .ar1{
+        position: relative;
+        left: -35px;
+        display: flex;
+        padding: 0px;
+        padding-left: 0px;
+    }
+    .s1{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
