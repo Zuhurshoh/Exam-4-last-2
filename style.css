@@ -248,6 +248,7 @@ position: relative;
   bottom: 1010px;
 }
 .s7{
+ 
   position: relative;
   bottom: 1200px;
   margin: 150px;
@@ -267,7 +268,17 @@ position: relative;
   padding: 30px;
   text-align: center;
 }
-
+.s9{
+  border: 1px solid #e6e1e1;
+  padding: 20px;
+  padding-bottom: 50px;
+  margin: 0px;
+  position: relative;
+  bottom: 1150px;
+  display: flex;
+  justify-content: space-around;
+  background-color: #F9F9F9;
+}
 
 @media (max-width: 510px) {
   .ar2 {
@@ -415,6 +426,16 @@ display: none;
   position: relative;
   bottom: 1880px;
   left: 0px;
+}
+.s9{
+  border: 1px solid #e6e1e1;
+  padding: 20px;
+  padding-bottom: 50px;
+  margin: 0px;
+  position: relative;
+  bottom: 1850px;
+  flex-direction: column;
+  justify-content: space-around;
 }
 
 }
