@@ -247,6 +247,27 @@ position: relative;
   position: relative;
   bottom: 1010px;
 }
+.s7{
+  position: relative;
+  bottom: 1200px;
+  margin: 150px;
+}
+.s8{
+  display: grid;
+  grid-template-columns: repeat(4, 300px);
+  gap: 20px;
+  place-content: center;
+  position: relative;
+  bottom: 1200px;
+  left: 40px;
+}
+.di1{
+  border: 1px solid #F9F9F9;
+  background-color: #F9F9F9;
+  padding: 30px;
+  text-align: center;
+}
+
 
 @media (max-width: 510px) {
   .ar2 {
@@ -381,4 +402,19 @@ display: none;
   position: relative;
   bottom: 1830px;
 }
+.s7{
+  position: relative;
+  bottom: 1900px;
+  margin: 20px;
+}
+.s8{
+  display: grid;
+  grid-template-columns: repeat(2, 200px);
+  gap: 10px;
+  place-content: center;
+  position: relative;
+  bottom: 1880px;
+  left: 0px;
+}
+
 }
