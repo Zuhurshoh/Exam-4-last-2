@@ -242,13 +242,12 @@ position: relative;
   background-color: #F9F9F9;
   display: flex;
   gap: 20px;
- 
-
 }
 .hhh1{
   position: relative;
   bottom: 1010px;
 }
+
 @media (max-width: 510px) {
   .ar2 {
     display: none;
