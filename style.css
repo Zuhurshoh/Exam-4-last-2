@@ -24,6 +24,98 @@
 .im3{
     display: none;
 }
+.s2{
+    height: 100vh;
+    background-color: #E8E8E8;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+
+}
+.div2{
+
+    color: #0000008C;
+    border: 1px solid white;
+    background-color: white;
+    display: inline-block;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    right: -250px;
+}
+.div3{
+    background-color: #D0D0D0;
+    color: white;
+    padding: 10px 70px;
+    padding-bottom: 100px;
+    position: relative;
+    bottom: -210px;
+}
+.div4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    
+}
+.imgg{
+    position: relative;
+    right: -320px;
+    top: 10px;
+}
+.img1{
+    position: relative;
+    bottom: -100px;
+}
+.s3{
+  text-align: center;
+  margin-top: 100px;
+}
+.div5{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0px 250px;
+}
+.pp{
+    color: white;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: black;
+    padding: 5px;
+}
+.s4{
+    place-content: center;
+    display: grid;
+    grid-template-columns: repeat(4, 300px);
+    grid-template-rows: repeat(2, 350px);
+    gap: 20px;
+    background-color: rgb(248, 243, 243);
+    padding: 40px;
+}  
+.div6{
+    justify-content: center;
+    background-color: #FAFAFA;
+    padding: 40px;
+
+} 
+.div6 p{
+    color: #00000080;
+}
+.div6 h4{
+    font-weight: 400;
+}
+.div6 h5{
+    font-weight: 900;
+}
+.h1hh{
+    margin-top: 40px;
+    font-weight: 600;
+ text-align: center;
+ margin-bottom: 30px;
+
+}
 
 @media (max-width: 510px){
     .ar2{
@@ -47,4 +139,57 @@
         align-items: center;
         justify-content: space-between;
     }
+    .s2{
+        text-align: center;
+        flex-direction: column;
+    }
+    .imgg{
+        display: none;
+
+    }
+    .div2{
+        display: none;
+
+    }
+    .ar5{
+        position: relative;
+        bottom: 400px;
+        width: 90%;
+
+    }
+    .img1{
+        position: relative;
+        
+        width: 70%;
+    }
+    .p1p{
+        display: none;
+    }
+    .s3{
+  text-align: center;
+  margin-top: 50px;
+}
+.div5{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0px 0px;
+}
+.p1p1{
+    display: none;
+}
+.s4{
+    position: relative;
+    top: -530px;
+    place-content: center;
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    grid-template-rows: repeat(8, 350px);
+    gap: 10px;
+    background-color: rgb(248, 243, 243);
+    
+}  
+
+
+
 }
